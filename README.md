@@ -8,3 +8,5 @@ Learning Git and Github
 -Branching
 -Pull Requests
 -merging
+
+I learned how to create a new branch in GitHub.
